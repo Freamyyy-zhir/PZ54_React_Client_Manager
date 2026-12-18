@@ -7,8 +7,8 @@ export default function ClientCard({ client, onRemove, onToggle }) {
       <span className="pill">{client.active ? "Активен" : "Неактивен"}</span>
     </div>
     <div className="client-actions">
-      <button className="secondary" onClick={() => onToggle(client.id)}>Изменить статус</button>
-      <button className="danger" onClick={() => onRemove(client.id)}>Удалить</button>
+      <button type="button" className="secondary" onClick={() => onToggle(client.id)}>Изменить статус</button>
+      <button type="button" className="danger" onClick={() => onRemove(client.id)}>Удалить</button>
     </div>
   </article>;
 }
